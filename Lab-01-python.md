@@ -9,6 +9,7 @@ OBJECTIVES:
 2.	To code the python function which results in printing the middle word, longest word and reversing the words in the sentence.
 3.	To find the triplets from the list whose sum is zero.
 4.	To find the list of students who are attending both the classes and who are not.
+
 FEATURES:
 1.	Making sure the password matches the criteria
 •	Length should be between 6 and 16
@@ -23,6 +24,7 @@ CONFIGURATION:
 	Processor: Intel Dual Core i7-6500U 2.5 GHz
 	RAM: 8 GB
 	SOFTWARE: PYTHON IDE
+
 INPUT/OUTPUT:
  
  
