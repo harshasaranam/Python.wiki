@@ -3,6 +3,7 @@ PYTHON
 
 AUTHOR:
 Harsha Saranam-16230289
+
 OBJECTIVES:
 1.	To validate the password from user input by mentioned criteria.
 2.	To code the python function which results in printing the middle word, longest word and reversing the words in the sentence.
