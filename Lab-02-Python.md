@@ -119,7 +119,7 @@ class Student(Member):              #class      #inheritance
     def get_info(self):
         return "ID is :"+ str(self.id)+ " name is :" + str(self.name)+" Contact number is: " +str(self.mob)+"Category:"+str(self.type)
 
-person1=Student("harsha","16230289","6692548527")       #instances for class student
+person1=Student("harsha","16230289","6696113327")       #instances for class student
 person2=Student("vardhan","16266855","8468458527")      #instances for class student
 person3=Student("gupta","15238799","8168248241")        #instances for class student
 person4=Student("saranam","16230287","8162548527")      #instances for class student
